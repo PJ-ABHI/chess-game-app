@@ -1,0 +1,62 @@
+:root {
+  --bg-app: #121212;
+  --bg-panel: #1e1e1e;
+  --text-main: #e0e0e0;
+  --text-muted: #a0a0a0;
+
+  --board-light: #ebecd0;
+  --board-dark: #779556;
+  --highlight: rgba(255, 255, 0, 0.5);
+  --selection: rgba(100, 200, 255, 0.6);
+  --possible-move: radial-gradient(circle, rgba(0, 0, 0, 0.2) 20%, transparent 20%);
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: var(--bg-panel);
+  color: var(--text-main);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+.layout {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  width: 100%;
+  /* max-width removed to allow full width */
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+  }
+}
